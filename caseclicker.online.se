@@ -1,0 +1,22 @@
+Done! I upgraded you to **v2** — `case-clicker-clone-v2.html`, open it in your browser:
+
+### ⚔️ Case Battles
+- Pick any case + 1 / 3 / 5 rounds + 1-3 bots (Donk, ZyWoo, m0NESY...)
+- Entry = case price × rounds
+- You and bots open every round live, totals update in real time
+- Highest total wins **all skins** — if you win they go straight to inventory
+- Battle history log
+
+### 🔄 Trading
+- **Bot Traders:** 3 live 1-for-1 offers (Your item ⇄ Bot item). Sometimes profitable, sometimes not. Refresh anytime
+- **Trade-Up Contract** like real CS: select 5 items of the same rarity → get 1 random item of the next rarity up (blue→purple→pink→red)
+
+### 🎮 4 Minigames
+1. **🪙 Coinflip** — bet balance, Heads/Tails, pays 1.9x
+2. **📈 Crash** — bet, multiplier climbs, cash out before it crashes
+3. **🎰 Jackpot** — you + 3 bots throw bets in a pot, tickets = bet size, winner takes 90%
+4. **⬆️ Upgrader** — risk an inventory item for 1.5x / 2x / 5x / 10x value. Chance = your/target × 93%
+
+Your old progress carries over automatically (v1 save is imported).
+
+Want v3 next? I can add 2v2 team battles, auction house, armory pass / XP levels, and daily missions.
